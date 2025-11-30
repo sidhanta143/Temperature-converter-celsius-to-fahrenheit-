@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+
+    
+    <style>
+        textarea{
+            height: 100px;
+            margin-left: 20px;
+        }
+       
+table{
+    height: 300px;
+    width: 300px;
+    background-color: aliceblue;
+    margin-top: 25%;
+    border-radius: 10px;
+}
+body{
+    background-color: aqua;
+}
+    </style>
+    
+</head>
+<body>
+    <center>
+    <form id="forms">
+        <table border="1">
+            <tr>
+                <td>
+                   Celcius: <input id="input" type="number"placeholder="Enter the celcius !">
+                   
+                </td>
+            </tr>
+          
+            <tr>
+                
+                <td>
+                    <center>
+                    <button type="button"onclick="celcius()">Convert</button>
+                     <!-- <input type="button"value="Convert"onclick="click()"> -->
+                    </center>
+                </td>
+                
+            </tr>
+            <tr>
+                <td>
+                   <textarea type="textarea" name="result" id="result" cols="30"></textarea>
+                </td>
+            </tr>
+         
+        </table>
+    </form>
+    </center>
+</body>
+<script>
+        function celcius(){
+           let c,f;
+            c=document.getElementById("input").value;
+            fara=(c*1.8)+32;
+            // document.write(fara);
+            document.getElementById("result").value=fara;
+           }
+    </script>
+</html>

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+        
+        
+</head>
+<body>
+    <center>
+    <form >
+        <table border="1">
+            <tr>
+                <td>
+                    fara:<input type="number" id="fara">
+                </td>
+            </tr>
+            
+            <tr>
+                
+                <td>
+                    <center>
+                    <button type="button"onclick="print()">Convert</button>
+                </td>
+                </center>
+            </tr>
+            <tr>
+                <td>
+                    <textarea name="" id="textarea"></textarea>
+                </td>
+            </tr>
+        </table>
+    </form>
+    </center>
+</body>
+
+ <script>
+        
+function print(){
+    // let f,c;
+    f=document.getElementById("fara").value;
+    cel=  ((f-32)*5)/9;
+    // document.write(cel);
+    document.getElementById("textarea").value=cel;
+        }
+    </script>
+    
+</html>

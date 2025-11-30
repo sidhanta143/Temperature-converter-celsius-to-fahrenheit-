@@ -1,0 +1,31 @@
+#form{
+    height: 455px;
+    width: 455px;
+    border: 2px solid black;
+    margin-top: 80px;
+    
+    border-radius: 5px;
+    background-color: aliceblue;
+}
+#img{
+    height: 250px;
+    width: 450px;
+   border-radius: 10px;
+   margin-left: 0px;
+   margin-top: 25px;
+   /* background-color: aliceblue; */
+
+}
+#row{
+    font-size: 30px;
+}
+body{
+    background-color: rgb(127, 127, 246);
+     /* background: linear-gradient(white,rgb(85, 85, 234)); */ */
+}
+#but{
+    font-size: 20px;
+    border-radius: 10px;color: blue;
+    background-color: rgb(86, 174, 225);
+}
+
